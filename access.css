@@ -1,0 +1,60 @@
+/* The public sign-in and application share the night palette and field treatment. */
+.access-dialog {
+  width: min(760px, calc(100% - 32px)); max-width: none; max-height: calc(100dvh - 32px);
+  margin: auto; padding: 0; overflow: auto; overscroll-behavior: contain;
+  border: 1px solid var(--control-line); border-radius: 4px; background: var(--paper); color: var(--ink);
+  box-shadow: 0 24px 90px #050a0b99;
+}
+.access-dialog::backdrop { background: #070e10b8; }
+.access-layout { display: grid; grid-template-columns: minmax(0,.70fr) minmax(0,1.3fr); }
+.access-art {
+  background: linear-gradient(0deg,#0d181b99,transparent 52%), url("/art/night-pass-small.webp") 61% center/cover;
+  border-inline-end: 1px solid var(--rule);
+}
+.access-content { position: relative; padding: 44px clamp(24px,3vw,44px) 28px; }
+.access-content .eyebrow, .join-story .eyebrow {
+  color: #d3c4d2; letter-spacing: .13em; font-size: 11px; font-weight: 650;
+}
+.access-content .knot, .access-content .knot::after, .join-story .knot, .join-story .knot::after { background: var(--violet); }
+.access-dialog h2 { margin: 14px 0 24px; font: 500 clamp(36px,4.2vw,55px)/1.02 var(--serif); letter-spacing: -.05em; }
+.access-close {
+  position: absolute; top: 8px; right: 8px; width: 40px; height: 40px; display: grid; place-items: center;
+  background: transparent; color: var(--muted); border: 0; border-radius: 3px;
+}
+.access-close:hover { background: var(--surface); color: var(--ink); }
+.access-dialog label, .join-flow__field > label { display: block; font-size: 14px; font-weight: 650; }
+.access-dialog input, .join-flow :is(input:not([type=radio]),select,textarea) {
+  width: 100%; min-width: 0; min-height: 48px; border: 1px solid var(--control-line); border-radius: 3px;
+  background: var(--field); color: var(--ink); padding: 11px 14px; font: inherit; font-size: 16px;
+}
+.access-dialog input:is(:focus,:focus-visible), .join-flow :is(input,textarea,select):is(:focus,:focus-visible) {
+  outline: 2px solid var(--violet); outline-offset: 1px; border-color: var(--violet);
+}
+.access-dialog label { margin-bottom: 7px; }
+.access-dialog label:not(:first-child) { margin-top: 16px; }
+.secret-field { position: relative; }
+.secret-field input, .join-flow .secret-field input { padding-inline-end: 88px; }
+.secret-toggle {
+  position: absolute; inset: 3px 4px 3px auto; border: 0; border-radius: 2px; padding: 0 10px;
+  background: transparent; color: var(--violet); font: 650 12px Manrope,sans-serif;
+}
+.secret-toggle:hover { background: var(--surface); }
+.access-message { color: var(--muted); font-size: 13px; line-height: 1.5; }
+.access-message:not(:empty) { margin-top: 12px; }
+.access-message a { color: var(--violet); text-decoration: underline; text-underline-offset: 3px; }
+.access-content .action { width: 100%; margin-top: 24px; font-size: 15px; }
+.access-content .action:disabled { opacity: .7; cursor: wait; }
+.access-telegram, .access-join a { display: inline-flex; align-items: center; gap: 7px; color: var(--violet); font-weight: 650; }
+.access-telegram { justify-content: center; width: 100%; min-height: 42px; margin-top: 6px; font-size: 14px; }
+.access-join { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 10px; margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--rule); font-size: 14px; color: var(--muted); }
+.access-join a, .access-telegram, .access-preview a { text-decoration: underline; text-underline-offset: 4px; }
+.access-preview { margin-top: 16px; font-size: 12px; line-height: 1.5; color: var(--muted); }
+.access-preview a { color: var(--violet); }
+@media (max-width: 610px) {
+  .access-dialog { width: min(420px,calc(100% - 24px)); max-height: calc(100dvh - 24px); }
+  .access-layout { display: block; }
+  .access-art { height: clamp(62px,13vh,102px); border: 0; border-bottom: 1px solid var(--rule); background-position: center,65% 41%; }
+  .access-content { padding: 24px 22px; }
+  .access-dialog h2 { margin: 8px 0 18px; }
+}
+@media (max-height: 520px) { .access-art { display: none; } .access-layout { display: block; } .access-dialog { max-width: 480px; } }

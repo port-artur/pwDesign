@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#11191b">
+  <meta name="color-scheme" content="dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action 'none'; base-uri 'none'">
+  <link rel="icon" href="/art/clan-sword.webp">
+  <link rel="stylesheet" href="/theme.css">
+  <link rel="stylesheet" href="/atlas.css">
+  <link rel="stylesheet" href="/night.css">
+  <link rel="stylesheet" href="/access.css">
+  <link rel="stylesheet" href="join.css">
+  <link rel="stylesheet" href="atlas-theme.css">
+  <script type="module" src="/access.js"></script>
+  <script type="module" src="entry.js"></script>
+  <title>Вступление в Newtag · Клановый портал</title>
+</head>
+<body class="night join-stand">
+  <a class="skip" href="#join-main">К анкете</a>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="brand" href="/" aria-label="Newtag, на главную">
+        <img src="/art/sword-mark.webp" width="28" height="59" alt="">
+        <span class="brand-type"><strong>Newtag</strong><small>Perfect World</small></span>
+      </a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a class="nav-link" href="/#clan">О клане</a>
+        <a class="nav-link" href="/#contact">Связь</a>
+        <a class="nav-link nav-join" href="/join/" data-current aria-current="page">Вступление</a>
+      </nav>
+      <a class="login" href="/join/?login" data-login aria-haspopup="dialog"><i class="icon i-user" aria-hidden="true"></i><span>Войти</span></a>
+    </div>
+  </header>
+  <main class="join-main" id="join-main" tabindex="-1">
+    <header class="join-story">
+      <picture aria-hidden="true">
+        <source media="(max-width: 860px)" srcset="/art/night-pass-phone.webp 640w, /art/night-pass-small.webp 936w" sizes="100vw">
+        <img src="/art/night-pass-mid.webp" srcset="/art/night-pass-small.webp 936w, /art/night-pass-mid.webp 1200w" sizes="(max-width: 860px) 100vw, 46vw" width="1200" height="800" alt="">
+      </picture>
+      <div class="join-story-copy">
+        <p class="eyebrow"><span class="knot" aria-hidden="true"></span>Perfect World <b aria-hidden="true">/</b> 30-й сервер</p>
+        <h1>Вступление в клан</h1>
+        <p class="join-story-note">После отправки вы сможете следить за решением офицера в своём кабинете.</p>
+      </div>
+    </header>
+    <div data-newtag-join>
+      <noscript>
+        <h2 class="join-flow__title">Анкета</h2>
+        <p>Для анкеты на сайте нужен JavaScript. Можно зарегистрироваться через кланового бота.</p>
+        <p><a href="https://t.me/Newtagclanbot?start=registration">Регистрация в Telegram ↗</a></p>
+        <p><a href="https://newtag.pw/">Официальный сайт Newtag</a></p>
+      </noscript>
+    </div>
+  </main>
+</body>
+</html>

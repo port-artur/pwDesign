@@ -1,0 +1,84 @@
+.join-flow { color: var(--ink); overflow-wrap: anywhere; min-width: 0; }
+.join-flow__meta { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+.join-flow__step { color: var(--muted); font-size: 13px; font-weight: 650; }
+.join-flow__progress { display: flex; gap: 6px; list-style: none; padding: 0; margin: 0; }
+.join-flow__progress li { flex: 1; min-width: 0; }
+.join-flow__progress button {
+  width: 100%; min-height: 34px; padding: 7px 0 0; text-align: left; background: none;
+  border: 0; border-top: 2px solid var(--rule); border-radius: 0; color: var(--muted);
+  font: 600 clamp(11px,.94vw,14px)/1.2 Manrope,sans-serif;
+}
+.join-flow__progress button:disabled { cursor: default; opacity: .76; }
+.join-flow__progress [data-complete] button { border-color: #9c83a5; }
+.join-flow__progress [aria-current] button { border-color: var(--violet); color: var(--violet); opacity: 1; }
+.join-flow__title { margin: clamp(20px,2.4vw,36px) 0 clamp(16px,1.7vw,26px); font: 500 clamp(37px,3.6vw,58px)/1.04 var(--serif); letter-spacing: -.047em; scroll-margin-top: 96px; }
+.join-flow__title:focus { outline: none; }
+.join-flow__fields { display: grid; gap: 20px; }
+.join-flow__field { min-width: 0; }
+.join-flow__field > label { margin-bottom: 8px; }
+.join-flow__field :is(input,textarea)::placeholder { color: #a4afac; opacity: 1; }
+.join-flow__field textarea { display: block; min-height: 78px; resize: vertical; line-height: 1.45; }
+.join-flow__hint, .join-flow__field-error, .join-flow__telegram-hint { margin: 6px 0 0; font-size: 13px; line-height: 1.45; color: var(--muted); }
+.join-flow__field-error, .join-flow__alert { color: var(--error); }
+.join-flow [aria-invalid=true] { border-color: var(--error); }
+.join-flow__alert:not(:empty) { margin-top: 16px; }
+.join-flow__field input, .join-flow__field textarea, .join-flow__field select, .join-flow__native { scroll-margin-block: 100px 24px; }
+.join-flow__native { position: relative; }
+.join-flow .join-flow__native select { appearance: none; padding-inline-end: 40px; }
+.join-flow__native > .i-chevron { position: absolute; top: 50%; right: 14px; transform: translateY(-50%); pointer-events: none; color: var(--violet); }
+.join-flow .profession-native select { padding-inline-start: 49px; }
+.profession-native > img, .profession-native > .i-compass { position: absolute; left: 13px; top: 50%; transform: translateY(-50%); width: 25px; height: 25px; object-fit: contain; pointer-events: none; color: var(--violet); }
+.profession-grid { display: none; }
+.join-flow__actions { display: flex; align-items: center; justify-content: flex-end; gap: 16px; margin-top: 26px; }
+.join-validation { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.join-flow__actions .action { font-size: 15px; min-width: 144px; gap: 20px; }
+.join-flow__actions .join-back { margin-inline-end: auto; }
+.join-back, .join-edit, .join-link {
+  display: inline-flex; align-items: center; gap: 7px; padding: 6px 0; background: none; border: 0;
+  color: var(--violet); font: 650 14px/1.35 Manrope,sans-serif;
+}
+.join-back .icon { transform: rotate(180deg); }
+.join-flow button:not(:disabled):is(.join-edit,.join-back):hover, .join-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+.join-flow button:disabled { cursor: default; }
+.join-flow [aria-busy=true] button { cursor: wait; }
+.join-flow__foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 18px; margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--rule); }
+.join-flow__foot p, .join-mode { font-size: 12px; line-height: 1.5; color: var(--muted); }
+.join-flow__foot .join-link { font-size: 13px; }
+.join-flow__summary { margin: 0; }
+.join-summary-group { padding: 16px 0; border-top: 1px solid var(--rule); }
+.join-summary-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.join-summary-head h3 { font: 500 25px var(--serif); }
+.join-summary-group dl { display: grid; gap: 8px; margin: 9px 0 0; }
+.join-summary-group dl > div { display: grid; grid-template-columns: minmax(0,.87fr) minmax(0,1.13fr); gap: 16px; font-size: 14px; line-height: 1.5; }
+.join-summary-group dt { color: var(--muted); }
+.join-summary-group dd { margin: 0; white-space: pre-wrap; }
+.join-done-mark { display: grid; place-items: center; margin: 14px 0 20px; width: 58px; height: 58px; color: var(--violet); border: 1px solid var(--rule); border-radius: 50%; }
+.join-done-mark .icon { width: 30px; height: 30px; }
+.join-result p, [data-join-fallback] p { max-width: 45ch; color: var(--muted); line-height: 1.6; }
+.join-result .join-flow__actions, [data-join-fallback] .join-flow__actions { justify-content: flex-start; flex-wrap: wrap; }
+@media (min-width: 861px) {
+  .profession-native { display: none; }
+  .profession-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 6px; }
+  .profession-choice {
+    position: relative; display: flex; align-items: center; min-width: 0; min-height: 43px; gap: 9px;
+    padding: 5px 9px; border: 1px solid var(--rule); border-radius: 3px; background: var(--field);
+    font-size: clamp(12px,.96vw,15px); line-height: 1.2; cursor: pointer;
+  }
+  .profession-choice:hover { background: var(--surface); border-color: var(--control-line); }
+  .profession-choice:has(:checked) { background: #2e2936; color: #f0dfef; border-color: var(--violet); }
+  .profession-choice:has(:focus-visible) { outline: 2px solid var(--focus); outline-offset: 2px; }
+  .profession-choice input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+  .profession-choice img { width: 27px; height: 27px; object-fit: contain; flex-shrink: 0; }
+}
+@media (max-width: 480px) {
+  .join-flow__progress { gap: 5px; }
+  .join-flow__fields { gap: 16px; }
+  .join-flow__actions { margin-top: 20px; }
+  .join-flow__foot { margin-top: 18px; }
+  .join-summary-group dl > div { grid-template-columns: 1fr; gap: 2px; }
+  .join-flow__actions .action { min-width: 124px; }
+}
+@media (forced-colors: active) {
+  .profession-choice:has(:checked), .join-flow__progress [aria-current] button { border-color: Highlight; }
+  .join-flow__progress button { color: ButtonText; }
+}

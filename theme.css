@@ -1,0 +1,43 @@
+@font-face {
+  font-family: "Atlas Serif";
+  src: url("/art/fonts/serif-cyr.woff2") format("woff2");
+  font-weight: 400 700; font-display: swap;
+  unicode-range: U+0400-052F,U+2116;
+}
+@font-face {
+  font-family: "Atlas Serif";
+  src: url("/art/fonts/serif-latin.woff2") format("woff2");
+  font-weight: 400 700; font-display: swap;
+  unicode-range: U+0000-024F,U+2000-206F;
+}
+@font-face {
+  font-family: Manrope;
+  src: url("/art/fonts/manrope-cyrillic.woff2") format("woff2");
+  font-weight: 200 800; font-display: swap;
+  unicode-range: U+0400-052F,U+2116;
+}
+@font-face {
+  font-family: Manrope;
+  src: url("/art/fonts/manrope-latin.woff2") format("woff2");
+  font-weight: 200 800; font-display: swap;
+  unicode-range: U+0000-024F,U+2000-206F;
+}
+:root { --serif: "Atlas Serif", Georgia, serif; }
+.night {
+  --paper: #141c1d;
+  --ink: #f2eee3;
+  --violet: #ccafe8;
+  --plum: #dfc7f5;
+  --muted: #bec7c6;
+  --rule: #a4b7b239;
+  --focus: #e4c4ff;
+  --night: #11191b;
+  --surface: #1c2727;
+  --field: #121b1c;
+  --control-line: #5b6b68;
+  --primary-fill: #c6a5e5;
+  --primary-ink: #21172b;
+  --error: #ffb6af;
+  color: var(--ink);
+  color-scheme: dark;
+}

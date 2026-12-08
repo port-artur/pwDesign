@@ -1,0 +1,180 @@
+{
+  "fields": [
+    {
+      "key": "nickname",
+      "label": "Ник в игре",
+      "type": "text",
+      "required": true,
+      "options": [],
+      "placeholder": "",
+      "min": null,
+      "max": null,
+      "max_length": null,
+      "skip_if_value": null,
+      "skip_count": 0,
+      "skip_if": null
+    },
+    {
+      "key": "profession",
+      "label": "Профессия",
+      "type": "profession",
+      "required": true,
+      "options": [],
+      "placeholder": "",
+      "min": null,
+      "max": null,
+      "max_length": null,
+      "skip_if_value": null,
+      "skip_count": 0,
+      "skip_if": null
+    },
+    {
+      "key": "Come1",
+      "label": "Ваш прошлый опыт:",
+      "type": "text",
+      "required": true,
+      "options": [],
+      "placeholder": "Ник - клан - сервер ",
+      "min": null,
+      "max": null,
+      "max_length": null,
+      "skip_if_value": null,
+      "skip_count": 0,
+      "skip_if": null
+    },
+    {
+      "key": "come2",
+      "label": "Ваш опыт GvG",
+      "type": "text",
+      "required": true,
+      "options": [],
+      "placeholder": "В какой пати были? Что делали? ",
+      "min": null,
+      "max": null,
+      "max_length": null,
+      "skip_if_value": null,
+      "skip_count": 0,
+      "skip_if": null
+    },
+    {
+      "key": "come3",
+      "label": "Планы на 30 сервер",
+      "type": "text",
+      "required": true,
+      "options": [],
+      "placeholder": "Что планируете получить от игры",
+      "min": null,
+      "max": null,
+      "max_length": null,
+      "skip_if_value": null,
+      "skip_count": 0,
+      "skip_if": null
+    },
+    {
+      "key": "come4",
+      "label": "Есть ли опыт быть ПЛом на гвг?",
+      "type": "text",
+      "required": true,
+      "options": [],
+      "placeholder": "Есть ли опыт быть ПЛом на гвг?",
+      "min": null,
+      "max": null,
+      "max_length": null,
+      "skip_if_value": null,
+      "skip_count": 0,
+      "skip_if": null
+    }
+  ],
+  "professions": [
+    {
+      "name": "Воин",
+      "icon": "⚔️",
+      "image": "/api/professions/%D0%92%D0%BE%D0%B8%D0%BD/icon"
+    },
+    {
+      "name": "Маг",
+      "icon": "🔮",
+      "image": "/api/professions/%D0%9C%D0%B0%D0%B3/icon"
+    },
+    {
+      "name": "Стрелок",
+      "icon": "🏹",
+      "image": "/api/professions/%D0%A1%D1%82%D1%80%D0%B5%D0%BB%D0%BE%D0%BA/icon"
+    },
+    {
+      "name": "Танк",
+      "icon": "🛡️",
+      "image": "/api/professions/%D0%A2%D0%B0%D0%BD%D0%BA/icon"
+    },
+    {
+      "name": "Друид",
+      "icon": "🌿",
+      "image": "/api/professions/%D0%94%D1%80%D1%83%D0%B8%D0%B4/icon"
+    },
+    {
+      "name": "Странник",
+      "icon": "🗡️",
+      "image": "/api/professions/%D0%A1%D1%82%D1%80%D0%B0%D0%BD%D0%BD%D0%B8%D0%BA/icon"
+    },
+    {
+      "name": "Жрец",
+      "icon": "✝️",
+      "image": "/api/professions/%D0%96%D1%80%D0%B5%D1%86/icon"
+    },
+    {
+      "name": "Лучник",
+      "icon": "🎯",
+      "image": "/api/professions/%D0%9B%D1%83%D1%87%D0%BD%D0%B8%D0%BA/icon"
+    },
+    {
+      "name": "Паладин",
+      "icon": "⚜️",
+      "image": "/api/professions/%D0%9F%D0%B0%D0%BB%D0%B0%D0%B4%D0%B8%D0%BD/icon"
+    },
+    {
+      "name": "Шаман",
+      "icon": "🔥",
+      "image": "/api/professions/%D0%A8%D0%B0%D0%BC%D0%B0%D0%BD/icon"
+    },
+    {
+      "name": "Убийца",
+      "icon": "🗡️",
+      "image": "/api/professions/%D0%A3%D0%B1%D0%B8%D0%B9%D1%86%D0%B0/icon"
+    },
+    {
+      "name": "Бард",
+      "icon": "🎵",
+      "image": "/api/professions/%D0%91%D0%B0%D1%80%D0%B4/icon"
+    },
+    {
+      "name": "Мистик",
+      "icon": "💫",
+      "image": "/api/professions/%D0%9C%D0%B8%D1%81%D1%82%D0%B8%D0%BA/icon"
+    },
+    {
+      "name": "Страж",
+      "icon": "🏰",
+      "image": "/api/professions/%D0%A1%D1%82%D1%80%D0%B0%D0%B6/icon"
+    },
+    {
+      "name": "Дух крови",
+      "icon": "🩸",
+      "image": "/api/professions/%D0%94%D1%83%D1%85%20%D0%BA%D1%80%D0%BE%D0%B2%D0%B8/icon"
+    },
+    {
+      "name": "Жнец",
+      "icon": "💀",
+      "image": "/api/professions/%D0%96%D0%BD%D0%B5%D1%86/icon"
+    },
+    {
+      "name": "Призрак",
+      "icon": "👻",
+      "image": "/api/professions/%D0%9F%D1%80%D0%B8%D0%B7%D1%80%D0%B0%D0%BA/icon"
+    },
+    {
+      "name": "Гвардеец",
+      "icon": "🪏",
+      "image": "/api/professions/%D0%93%D0%B2%D0%B0%D1%80%D0%B4%D0%B5%D0%B5%D1%86/icon"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 1200 800">
+  <title>Night pass material map. Red is camera depth, green is flowing water, blue is lamplight.</title>
+  <defs>
+    <filter id="slope" x="-15%" y="-15%" width="130%" height="130%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="11"/>
+    </filter>
+    <filter id="spray" x="-25%" y="-15%" width="150%" height="130%">
+      <feGaussianBlur stdDeviation="1.25"/>
+    </filter>
+    <linearGradient id="road" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="395" y2="800">
+      <stop stop-color="#590000"/><stop offset=".25" stop-color="#680000"/>
+      <stop offset=".60" stop-color="#ad0000"/><stop offset="1" stop-color="#e50000"/>
+    </linearGradient>
+    <linearGradient id="crag" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="215" y2="800">
+      <stop stop-color="#540000"/><stop offset=".5" stop-color="#870000"/><stop offset="1" stop-color="#f00000"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#0000ff"/><stop offset=".32" stop-color="#0000c0"/>
+      <stop offset=".7" stop-color="#00003b"/><stop offset="1" stop-color="#000000"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="#000"/>
+  <!-- The moon and the entire skyline share the zero-depth plateau. Soft banks
+       join the successive terraces. The gate and the walkers each sit on a
+       plateau so camera movement preserves their painted proportions. -->
+  <g filter="url(#slope)">
+    <path fill="#160000" d="M-50 386 Q115 348 197 307L309 251 395 238 478 218 550 171 623 119 675 105 759 121 861 71 972 49 1080 29 1250 -20V850H-50Z"/>
+    <path fill="#2c0000" d="M-50 553L98 531Q203 502 314 489L391 443 409 362 474 342 490 302 554 277 590 233 668 200 716 204 841 143 932 139 1045 99 1154 88 1250 50V850H-50Z"/>
+    <path fill="url(#road)" d="M-50 659L40 608Q80 597 141 642L198 611 266 584 302 578 311 540 338 539 350 505 377 504 401 541 428 548 459 529 496 509 498 453 544 448 574 413 610 408 620 384 655 373 650 337 591 318 576 278 610 290 650 283 664 254 645 239 693 247 733 222 708 215 680 173 714 189 751 177 765 142 795 155 868 146 890 120 915 149 951 141 957 178 934 200 954 214 994 219 1061 195 1081 183 1071 226 1034 250 1066 248 1120 215 1250 179V850H-50Z"/>
+    <path fill="url(#crag)" d="M733 850Q764 740 757 654L800 621 828 602 853 553 872 529 895 512 920 476 960 454 979 411 1008 370 1017 322 1073 274 1081 230 1110 221 1122 140 1190 93 1250 78V850Z"/>
+    <path fill="#b00000" d="M490 684L502 624 529 595 548 565 561 555 575 570 593 565 607 544 620 542 634 571 650 578 665 565 680 577 692 622 681 676 648 687 617 712 588 705 562 690 531 692Z"/>
+  </g>
+  <!-- The banks, trees and temple roofs surrounding the four cascades are dry. -->
+  <g style="mix-blend-mode:screen" filter="url(#spray)" fill="#00ff00">
+    <path d="M444 272Q454 274 465 265L476 262Q467 273 468 288L467 320 460 319 454 324 445 324Q447 299 447 289Z"/>
+    <path fill="#00ca00" d="M539 207Q548 205 554 201L550 210 546 234 538 235Z"/>
+    <path fill="#00b600" d="M590 158L597 153 593 172 589 179 586 204 580 207 583 182 587 175Z"/>
+    <path fill="#009800" d="M693 119L704 117 702 137 699 160 690 170 693 143Z"/>
+  </g>
+  <g style="mix-blend-mode:screen" fill="url(#glow)">
+    <ellipse cx="817" cy="351" rx="63" ry="70"/>
+    <ellipse cx="360" cy="571" rx="23" ry="27"/>
+    <ellipse cx="525" cy="536" rx="13" ry="14"/>
+    <ellipse cx="707" cy="527" rx="10" ry="11"/>
+    <ellipse cx="876" cy="500" rx="11" ry="12"/>
+    <ellipse cx="807" cy="451" rx="9" ry="10"/>
+    <ellipse cx="890" cy="357" rx="9" ry="11"/>
+    <ellipse cx="674" cy="377" rx="8" ry="9"/>
+  </g>
+</svg>

@@ -1,0 +1,248 @@
+{
+  "responses": [
+    [
+      "/",
+      200,
+      "document"
+    ],
+    [
+      "/assets/newtag-emblem.webp",
+      200,
+      "image"
+    ],
+    [
+      "/assets/index-C_SpgQgV.css",
+      200,
+      "stylesheet"
+    ],
+    [
+      "/assets/index-BBT3oKZt.js",
+      200,
+      "script"
+    ],
+    [
+      "/assets/newtag-emblem.webp",
+      200,
+      "other"
+    ],
+    [
+      "/api/session",
+      200,
+      "fetch"
+    ],
+    [
+      "/assets/manrope-latin.woff2",
+      200,
+      "font"
+    ],
+    [
+      "/api/analytics/events",
+      204,
+      "fetch"
+    ],
+    [
+      "/assets/manrope-cyrillic.woff2",
+      200,
+      "font"
+    ],
+    [
+      "/api/registration-form",
+      200,
+      "fetch"
+    ],
+    [
+      "/api/analytics/events",
+      204,
+      "fetch"
+    ],
+    [
+      "/api/analytics/events",
+      204,
+      "fetch"
+    ],
+    [
+      "/api/analytics/events",
+      204,
+      "fetch"
+    ],
+    [
+      "/",
+      200,
+      "document"
+    ],
+    [
+      "/assets/index-BBT3oKZt.js",
+      200,
+      "script"
+    ],
+    [
+      "/assets/index-C_SpgQgV.css",
+      200,
+      "stylesheet"
+    ],
+    [
+      "/assets/newtag-emblem.webp",
+      200,
+      "image"
+    ],
+    [
+      "/assets/manrope-latin.woff2",
+      200,
+      "font"
+    ],
+    [
+      "/assets/manrope-cyrillic.woff2",
+      200,
+      "font"
+    ],
+    [
+      "/assets/newtag-emblem.webp",
+      200,
+      "other"
+    ],
+    [
+      "/api/session",
+      200,
+      "fetch"
+    ],
+    [
+      "/api/analytics/events",
+      204,
+      "fetch"
+    ]
+  ],
+  "dialogs": {
+    "login": {
+      "trigger": "Войти",
+      "text": "КЛАН NEWTAG\n\nВход в портал\n×\nВход\nПодать заявку\nВойти через Telegram\nили по логину\nЛогин\nПароль\nВойти",
+      "fields": [
+        "Логин",
+        "Пароль"
+      ],
+      "links": [
+        {
+          "label": "Войти через Telegram",
+          "href": "/auth/telegram"
+        }
+      ]
+    },
+    "register": {
+      "trigger": "Подать заявку",
+      "text": "КЛАН NEWTAG\n\nЗаявка на доступ\n×\nВход\nПодать заявку\nЛогин\nПароль\nПовтори пароль\nНик в игре\nПрофессия\nВыберите из списка\n \nВоин\nМаг\nСтрелок\nТанк\nДруид\nСтранник\nЖрец\nЛучник\nПаладин\nШаман\nУбийца\nБард\nМистик\nСтраж\nДух крови\nЖнец\nПризрак\nГвардеец\nВаш прошлый опыт:\nВаш опыт GvG\nПланы на 30 сервер\nЕсть ли опыт быть ПЛом на гвг?\nОтправить заявку",
+      "fields": [
+        "Логин",
+        "Пароль",
+        "Повтори пароль",
+        "Ник в игре",
+        " ВоинМагСтрелокТанкДруидСтранникЖрецЛучникПаладинШаманУбийцаБардМистикСтражДух кровиЖнецПризракГвардеец",
+        "Ваш прошлый опыт:",
+        "Ваш опыт GvG",
+        "Планы на 30 сервер",
+        "Есть ли опыт быть ПЛом на гвг?"
+      ],
+      "links": []
+    },
+    "teamspeak": {
+      "trigger": "TeamSpeak 3 / 6\nПодключиться к голосовому чату\n→",
+      "text": "ГОЛОСОВОЙ ЧАТ\n\nВыбери свою версию TeamSpeak\n×\nTeamSpeak 3\nTeamSpeak 6",
+      "fields": [],
+      "links": [
+        {
+          "label": "TeamSpeak 3",
+          "href": "ts3server://Newtag"
+        },
+        {
+          "label": "TeamSpeak 6",
+          "href": "tsserver://Newtag"
+        }
+      ]
+    }
+  },
+  "links": [
+    {
+      "title": "Перейти к содержанию",
+      "href": "#main"
+    },
+    {
+      "title": "NewtagPERFECT WORLD",
+      "href": "#home"
+    },
+    {
+      "title": "О клане",
+      "href": "#home"
+    },
+    {
+      "title": "Регистрация в Telegram",
+      "href": "https://t.me/Newtagclanbot?start=registration"
+    },
+    {
+      "title": "Карта Востока ↗",
+      "href": "https://map.leylin.tech/"
+    },
+    {
+      "title": "Кланнер в TelegramУчёт активности, регистрация, беседа и новости клана.@Newtagclanbot↗",
+      "href": "https://t.me/Newtagclanbot"
+    }
+  ],
+  "headings": [
+    "Newtag",
+    "Старт 30 сервера",
+    "Жизнь клана",
+    "PvP и PvE",
+    "Фарм КХ",
+    "Награды",
+    "Дружный коллектив",
+    "Принимаем целые КП",
+    "Помощь новичкам",
+    "Связь и организация",
+    "Вступай в Newtag"
+  ],
+  "mobile": {
+    "pageWidth": 390,
+    "viewport": 390
+  },
+  "initialTransfer": [
+    {
+      "path": "/",
+      "transferSize": 850,
+      "encodedBodySize": 550,
+      "decodedBodySize": 915
+    },
+    {
+      "path": "/assets/newtag-emblem.webp",
+      "transferSize": 197296,
+      "encodedBodySize": 196996,
+      "decodedBodySize": 196996
+    },
+    {
+      "path": "/assets/index-C_SpgQgV.css",
+      "transferSize": 40939,
+      "encodedBodySize": 40639,
+      "decodedBodySize": 40639
+    },
+    {
+      "path": "/assets/index-BBT3oKZt.js",
+      "transferSize": 484347,
+      "encodedBodySize": 484047,
+      "decodedBodySize": 484047
+    },
+    {
+      "path": "/assets/manrope-latin.woff2",
+      "transferSize": 24832,
+      "encodedBodySize": 24532,
+      "decodedBodySize": 24532
+    },
+    {
+      "path": "/assets/manrope-cyrillic.woff2",
+      "transferSize": 14652,
+      "encodedBodySize": 14352,
+      "decodedBodySize": 14352
+    },
+    {
+      "path": "/assets/newtag-emblem.webp",
+      "transferSize": 0,
+      "encodedBodySize": 196996,
+      "decodedBodySize": 196996
+    }
+  ]
+}

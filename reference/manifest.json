@@ -1,0 +1,195 @@
+{
+  "origin": "https://newtag.pw/",
+  "captured": "2026-12-07",
+  "files": [
+    {
+      "url": "https://newtag.pw/",
+      "file": "index.html",
+      "bytes": 915,
+      "sha256": "b849a35d3cd66bb8d3b8b18076e8839349c12a59f99acdeb3d8b3a7bdd703895",
+      "group": "document"
+    },
+    {
+      "url": "https://newtag.pw/assets/EventDateField-XwC_5WmX.js",
+      "file": "assets/EventDateField-XwC_5WmX.js",
+      "bytes": 148247,
+      "sha256": "df37e56a7752c2aea1c1a07161b5cb58e8d83d098a75b8540c9447d964282691",
+      "group": "lazy"
+    },
+    {
+      "url": "https://newtag.pw/assets/hls.light-B5YW9Yff.js",
+      "file": "assets/hls.light-B5YW9Yff.js",
+      "bytes": 361950,
+      "sha256": "b9cf9a23115737f5fd97ebdbb8011a6343de3cceb07e021159b08d7652cd4ee2",
+      "group": "lazy"
+    },
+    {
+      "url": "https://newtag.pw/assets/index-BBT3oKZt.js",
+      "file": "assets/index-BBT3oKZt.js",
+      "bytes": 484047,
+      "sha256": "bb89b8c414c1070f4e2420018fd6c6b92dc5567a79b7acd7dfe7a85433fb0eff",
+      "group": "initial"
+    },
+    {
+      "url": "https://newtag.pw/assets/index-C_SpgQgV.css",
+      "file": "assets/index-C_SpgQgV.css",
+      "bytes": 40639,
+      "sha256": "b66ed62010d23b3b2241c23abe9a13259391eee4ca338b45c44466615850609e",
+      "group": "initial"
+    },
+    {
+      "url": "https://newtag.pw/assets/manrope-cyrillic.woff2",
+      "file": "assets/manrope-cyrillic.woff2",
+      "bytes": 14352,
+      "sha256": "447c49583b1b735cc6f566151db1d24354cec41076c55dd98455cfbde9e806c1",
+      "group": "initial"
+    },
+    {
+      "url": "https://newtag.pw/assets/manrope-latin.woff2",
+      "file": "assets/manrope-latin.woff2",
+      "bytes": 24532,
+      "sha256": "8c2def024c1bf31aacf3624ae3c4d701269b4ec3dc765c04830839f0d36b2d9e",
+      "group": "initial"
+    },
+    {
+      "url": "https://newtag.pw/assets/newtag-emblem.webp",
+      "file": "assets/newtag-emblem.webp",
+      "bytes": 196996,
+      "sha256": "90aed902f8f4b103047413d7352c1c0a29c4aa46a77252fbe248631d8b00d2a9",
+      "group": "initial"
+    },
+    {
+      "url": "https://newtag.pw/api/professions/%D0%92%D0%BE%D0%B8%D0%BD/icon",
+      "file": "assets/professions/Воин.png",
+      "bytes": 6336,
+      "sha256": "d624438675ec8c1effe774b8333681fe076efcf9f62de51847b5418be796aeb3",
+      "group": "form-image"
+    },
+    {
+      "url": "https://newtag.pw/api/professions/%D0%9C%D0%B0%D0%B3/icon",
+      "file": "assets/professions/Маг.png",
+      "bytes": 21288,
+      "sha256": "02ea4c70f5d748a42637ad7bd37b37d7eead9c8e0680c09533356e7a433bf962",
+      "group": "form-image"
+    },
+    {
+      "url": "https://newtag.pw/api/professions/%D0%A1%D1%82%D1%80%D0%B5%D0%BB%D0%BE%D0%BA/icon",
+      "file": "assets/professions/Стрелок.png",
+      "bytes": 6665,
+      "sha256": "f8749233a2024d9b35bfa668cf6d1f32a1d2ac4cb9a205d6541f7d2a0651a4ab",
+      "group": "form-image"
+    },
+    {
+      "url": "https://newtag.pw/api/professions/%D0%A2%D0%B0%D0%BD%D0%BA/icon",
+      "file": "assets/professions/Танк.png",
+      "bytes": 21574,
+      "sha256": "95cf8b5c5c1015c1cb7d55590513f2642b28d79554d8a8e74ec13a45856ab7a4",
+      "group": "form-image"
+    },
+    {
+      "url": "https://newtag.pw/api/professions/%D0%94%D1%80%D1%83%D0%B8%D0%B4/icon",
+      "file": "assets/professions/Друид.png",
+      "bytes": 21932,
+      "sha256": "c9624733f6449ee9b4c452b634cf971f09b84cda473dbb3eec98d6df34ddb3c4",
+      "group": "form-image"
+    },
+    {
+      "url": "https://newtag.pw/api/professions/%D0%A1%D1%82%D1%80%D0%B0%D0%BD%D0%BD%D0%B8%D0%BA/icon",
+      "file": "assets/professions/Странник.png",
+      "bytes": 6633,
+      "sha256": "bfea727dc994cdbea921b42ff807a221a18bedbb2901f4efedeaa4e64aeb3a17",
+      "group": "form-image"
+    },
+    {
+      "url": "https://newtag.pw/api/professions/%D0%96%D1%80%D0%B5%D1%86/icon",
+      "file": "assets/professions/Жрец.png",
+      "bytes": 21715,
+      "sha256": "9c80c3c0853a1430c76e54e1ce0041304e9f12f926df8a0f13612a4e5e180c61",
+      "group": "form-image"
+    },
+    {
+      "url": "https://newtag.pw/api/professions/%D0%9B%D1%83%D1%87%D0%BD%D0%B8%D0%BA/icon",
+      "file": "assets/professions/Лучник.png",
+      "bytes": 21629,
+      "sha256": "82be1a65f77f38bf6627df5946e260ef2d950a0e6a8146274b3903c176b50dad",
+      "group": "form-image"
+    },
+    {
+      "url": "https://newtag.pw/api/professions/%D0%9F%D0%B0%D0%BB%D0%B0%D0%B4%D0%B8%D0%BD/icon",
+      "file": "assets/professions/Паладин.png",
+      "bytes": 6666,
+      "sha256": "caf58634ada07bf30cc456866934774aae542e0914e6b123b139f7f968a6c6a6",
+      "group": "form-image"
+    },
+    {
+      "url": "https://newtag.pw/api/professions/%D0%A8%D0%B0%D0%BC%D0%B0%D0%BD/icon",
+      "file": "assets/professions/Шаман.png",
+      "bytes": 6385,
+      "sha256": "d44a1d11db66bcf74b9e72bcc4b5a7faf4fcfba84f1ce0c4d0ada3db8a2051de",
+      "group": "form-image"
+    },
+    {
+      "url": "https://newtag.pw/api/professions/%D0%A3%D0%B1%D0%B8%D0%B9%D1%86%D0%B0/icon",
+      "file": "assets/professions/Убийца.png",
+      "bytes": 21834,
+      "sha256": "061b8a9886adcdebf913d33279b2df834b2c8b51bf1b2e5564e6b932fe1ba559",
+      "group": "form-image"
+    },
+    {
+      "url": "https://newtag.pw/api/professions/%D0%91%D0%B0%D1%80%D0%B4/icon",
+      "file": "assets/professions/Бард.png",
+      "bytes": 5953,
+      "sha256": "33f4bfb9355f83abb4de6e9b7805434a3b22a8510f75b1a649c92d7a9861b94f",
+      "group": "form-image"
+    },
+    {
+      "url": "https://newtag.pw/api/professions/%D0%9C%D0%B8%D1%81%D1%82%D0%B8%D0%BA/icon",
+      "file": "assets/professions/Мистик.png",
+      "bytes": 21491,
+      "sha256": "5f876bc71f6ab4aa7737f35b4d526e8d9d3588b6672e08b1ccab8731eb86cd69",
+      "group": "form-image"
+    },
+    {
+      "url": "https://newtag.pw/api/professions/%D0%A1%D1%82%D1%80%D0%B0%D0%B6/icon",
+      "file": "assets/professions/Страж.png",
+      "bytes": 21551,
+      "sha256": "9bb7fb1f32a3142cf39e6c215c04d5847e7d8596b6190738ebd53d6af3778d9d",
+      "group": "form-image"
+    },
+    {
+      "url": "https://newtag.pw/api/professions/%D0%94%D1%83%D1%85%20%D0%BA%D1%80%D0%BE%D0%B2%D0%B8/icon",
+      "file": "assets/professions/Дух крови.png",
+      "bytes": 3797,
+      "sha256": "9f78816d40ce909b24bd3b5e6961d7c5f5ed4a4b28b9c3bcec252d4b3263e062",
+      "group": "form-image"
+    },
+    {
+      "url": "https://newtag.pw/api/professions/%D0%96%D0%BD%D0%B5%D1%86/icon",
+      "file": "assets/professions/Жнец.png",
+      "bytes": 21620,
+      "sha256": "7025e9d3d92e162f358846bebc6b220be2b8e62d139a8f3d923844ec812659bf",
+      "group": "form-image"
+    },
+    {
+      "url": "https://newtag.pw/api/professions/%D0%9F%D1%80%D0%B8%D0%B7%D1%80%D0%B0%D0%BA/icon",
+      "file": "assets/professions/Призрак.png",
+      "bytes": 21570,
+      "sha256": "8041546369079a3a44eeb64ca8f75b5cf0e0b02fab0fbfe85c317a996ef55182",
+      "group": "form-image"
+    },
+    {
+      "url": "https://newtag.pw/api/professions/%D0%93%D0%B2%D0%B0%D1%80%D0%B4%D0%B5%D0%B5%D1%86/icon",
+      "file": "assets/professions/Гвардеец.png",
+      "bytes": 3699,
+      "sha256": "b63299ddc656c55fdd1f6a9c97c7a728dad6b861e290d12539f4ce8f6c97b882",
+      "group": "form-image"
+    },
+    {
+      "url": "https://newtag.pw/api/registration-form",
+      "file": "evidence/registration-form.json",
+      "bytes": 4630,
+      "sha256": "c4f6d8da774a24ed41e5d11f18dc06464628a399cc05640f4ff52704f5180424",
+      "group": "guest-form-schema-pretty-printed"
+    }
+  ]
+}
