@@ -30,6 +30,10 @@ async function startPortal() {
     location.replace(home ? (view === 'activities' ? '/#clan' : '/') : loginUrl(result));
     return;
   }
+  if (preview && publicRoom(view)) {
+    location.replace('https://newtag.pw/#' + view);
+    return;
+  }
 
   const profileRequested = url.searchParams.has('profile');
   if (user && !result && !profileRequested && (url.searchParams.has('login') || user.status !== 'approved')) {

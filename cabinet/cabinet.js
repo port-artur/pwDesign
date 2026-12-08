@@ -34,7 +34,7 @@ function showPreviewTools(hasReceipt) {
   byId('banner-context').textContent = example ? 'Пример кабинета' : hasReceipt ? 'Тестовая заявка' : '30-й сервер';
   byId('preview-tools').hidden = false;
   byId('preview-note').textContent = example ? 'Примеры решений по вымышленной заявке.' :
-    hasReceipt ? 'Тестовая заявка сохранена в этом браузере.' : 'Локальный предпросмотр кабинета.';
+    hasReceipt ? 'Тестовая заявка сохранена в этом браузере.' : 'Предпросмотр кабинета.';
   byId('examples-link').hidden = Boolean(example);
   byId('examples').hidden = !example;
   byId('reset-preview').hidden = !hasReceipt || Boolean(example);

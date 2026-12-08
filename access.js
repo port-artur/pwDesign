@@ -59,7 +59,7 @@ function createDialog() {
         <div class="access-join">${onApplication
           ? '<a href="/join/">Вернуться к анкете</a>'
           : '<span>Впервые в клане?</span> <a href="/join/">Подать заявку <i class="icon i-arrow" aria-hidden="true"></i></a>'}</div>
-        ${preview ? '<p class="access-preview">Локальный просмотр. Вход доступен на <a href="https://newtag.pw/" target="_blank" rel="noopener noreferrer">основном сайте ↗</a>.</p>' : ''}
+        ${preview ? '<p class="access-preview">Демонстрация дизайна. Вход доступен на <a href="https://newtag.pw/" target="_blank" rel="noopener noreferrer">основном сайте ↗</a>.</p>' : ''}
       </div>
     </div>`;
   document.body.append(dialog);
@@ -115,7 +115,7 @@ async function signIn(event) {
     const previewNote = dialog.querySelector('.access-preview');
     const site = previewNote.querySelector('a').cloneNode(true);
     site.textContent = 'основной сайт Newtag ↗';
-    notice.replaceChildren('Это локальный просмотр. Для входа откройте ', site, '.');
+    notice.replaceChildren('Для входа откройте ', site, '.');
     previewNote.hidden = true;
     return;
   }
